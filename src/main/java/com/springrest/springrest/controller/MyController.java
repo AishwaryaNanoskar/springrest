@@ -48,7 +48,7 @@ public class MyController {
 	}
 
 	@DeleteMapping("/courses/{parseId}")
-	public ResponseEntity<HttpStatus> deleteCourse(@PathVariable long parseId) {
+	public ResponseEntity<HttpStatus> deleteCourse(@PathVariable long parseId) {  
 
 		try {
 			this.courseService.deleteCourse(parseId);
